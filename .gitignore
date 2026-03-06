@@ -1,0 +1,8 @@
+hostbuilt/python3.8/lib/python3.8/__pycache__/
+hostbuilt/python3.8/lib/python3.8/collections/__pycache__/
+hostbuilt/python3.8/lib/python3.8/concurrent/__pycache__/
+hostbuilt/python3.8/lib/python3.8/concurrent/futures/__pycache__/
+hostbuilt/python3.8/lib/python3.8/encodings/__pycache__/
+hostbuilt/python3.8/lib/python3.8/json/__pycache__/
+hostbuilt/python3.8/lib/python3.8/logging/__pycache__/
+rootfsbuilt/riscv/nds32le-linux-musl-v5d/
