@@ -1,0 +1,2 @@
+kernelbuilt/riscv32/nds32le-linux-glibc-v5d.txz filter=lfs diff=lfs merge=lfs -text
+rootfsbuilt/riscv/nds32le-linux-musl-v5d.tar.xz filter=lfs diff=lfs merge=lfs -text
